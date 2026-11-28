@@ -30,7 +30,7 @@ A production-grade **dbt pipeline on Databricks** that processes **843,097 raw j
 
 Raw scrapes move through the medallion layers: **raw → staging → intermediate → star schema marts**. In parallel, snapshots capture the change history from the staging layer. The lineage graph below shows every model dbt builds:
 
-![dbt lineage graph](img/lineage.png)
+![dbt lineage graph](img/lineage2.png)
 
 Key dbt features used in the project:
 
