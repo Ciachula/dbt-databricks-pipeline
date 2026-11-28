@@ -5,7 +5,7 @@ models:
       re-scrapes update in place, new jobs insert.
     config:
       meta:
-        owner: luke
+        owner: kaspe 
         tier: gold
     columns:
       - name: job_id
